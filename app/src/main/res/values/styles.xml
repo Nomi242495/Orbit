@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="OrbitDialog" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/orbit_dialog_background</item>
+        <item name="android:colorBackground">#191919</item>
+        <item name="android:colorForeground">#EEEEEE</item>
+        <item name="android:textColorPrimary">#EEEEEE</item>
+        <item name="android:textColorSecondary">#AAAAAA</item>
+        <item name="android:colorAccent">#22D3EE</item>
+        <item name="android:colorControlNormal">#AAAAAA</item>
+        <item name="android:colorControlActivated">#22D3EE</item>
+        <item name="android:colorControlHighlight">#304A50</item>
+        <item name="android:colorBackgroundFloating">#191919</item>
+        <item name="android:listChoiceBackgroundIndicator">@drawable/orbit_dialog_selection</item>
+    </style>
+</resources>
